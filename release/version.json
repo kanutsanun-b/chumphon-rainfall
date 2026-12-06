@@ -1,8 +1,8 @@
 {
   "app": {
-    "latest": "1.3.3",
-    "url": "https://github.com/kanutsanun-b/chumphon-rainfall/releases/download/v1.3.3/RainfallChumphon_Setup_1.3.3.exe",
-    "sha256": "e3092e3062963b4142b688ebda7b4d3f734adaca1098c9e9b5355c1389cfa3d3",
-    "notes": "เวอร์ชัน 1.3.3: เพิ่มแท็บข้อมูลฝนจังหวัดนครศรีธรรมราช แสดงแผนที่และสถานีแยกตามจังหวัด"
+    "latest": "1.3.4",
+    "url": "https://github.com/kanutsanun-b/chumphon-rainfall/releases/download/v1.3.4/RainfallChumphon_Setup_1.3.4.exe",
+    "sha256": "5d8ab19472d3fbba31c01a2884066b4ca329041c7486fd3b7a22992bfef0dfe9",
+    "notes": "เวอร์ชัน 1.3.4: เพิ่มแท็บนครศรีธรรมราช และแก้ปุ่ม Update ให้เปิดตัวติดตั้งหลังดาวน์โหลด"
   }
 }
